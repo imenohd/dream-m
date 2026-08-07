@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Mood Tracker</title>
+
+<link rel="stylesheet" href="mood.css">
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500&family=Cormorant+Garamond:wght@700&display=swap" rel="stylesheet">
+</head>
+
+<body>
+
+<div class="container">
+
+<h1>💜 Mood Tracker</h1>
+
+<p>How are you feeling today?</p>
+
+<div class="moods">
+
+<div class="mood">😊<span>Happy</span></div>
+
+<div class="mood">😍<span>Excited</span></div>
+
+<div class="mood">😌<span>Calm</span></div>
+
+<div class="mood">😴<span>Tired</span></div>
+
+<div class="mood">😢<span>Sad</span></div>
+
+<div class="mood">😖<span>Stressed</span></div>
+
+</div>
+
+<textarea placeholder="Write a short note about the reason..."></textarea>
+
+<button>Save Mood</button>
+
+</div>
+
+<script>
+
+const moods=document.querySelectorAll(".mood");
+
+moods.forEach(card=>{
+
+card.onclick=()=>{
+
+moods.forEach(c=>c.classList.remove("active"));
+
+card.classList.add("active");
+
+}
+
+});
+
+</script>
+
+</body>
+</html>

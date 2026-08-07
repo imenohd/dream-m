@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Dream Journal</title>
+
+<link rel="stylesheet" href="journal.css">
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500&family=Cormorant+Garamond:wght@700&display=swap" rel="stylesheet">
+
+</head>
+
+<body>
+
+<div class="container">
+
+<h1>🌙 Dream Journal</h1>
+
+<p>Write today's dream before it fades away.</p>
+
+<form>
+
+<label>Dream Title</label>
+
+<input
+type="text"
+placeholder="Give your dream a title...">
+
+<label>Date</label>
+
+<input
+type="date"
+id="date">
+
+<label>How did you feel?</label>
+
+<select>
+
+<option>😊 Happy</option>
+
+<option>😌 Peaceful</option>
+
+<option>😢 Sad</option>
+
+<option>😨 Scary</option>
+
+<option>🤯 Weird</option>
+
+<option>😍 Excited</option>
+
+</select>
+
+<label>Your Dream</label>
+
+<textarea
+placeholder="Start writing your dream here..."></textarea>
+
+<div class="buttons">
+
+<button type="submit">
+
+Save Dream
+
+</button>
+
+<button type="reset" class="clear">
+
+Clear
+
+</button>
+
+</div>
+
+</form>
+
+</div>
+
+<script>
+
+document.getElementById("date").valueAsDate=new Date();
+
+</script>
+
+</body>
+</html>
